@@ -1,0 +1,405 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  background: #3565a3;
+  padding: 20px 45px;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: white;
+  font-size: 24px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+}
+
+.nav-links a:hover {
+  text-decoration: underline;
+}
+
+.ticker {
+  background: #e5a900;
+  color: #10283d;
+  overflow: hidden;
+  padding: 12px 0;
+}
+
+.ticker-text {
+  white-space: nowrap;
+  animation: move 20s linear infinite;
+}
+
+@keyframes move {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(-100%);
+  }
+}
+
+.container {
+  display: flex;
+  gap: 30px;
+  margin-top: 30px;
+  padding: 0 30px;
+}
+
+.report {
+  flex: 1;
+  min-width: 0;
+  min-height: 500px;
+  background: #10283d;
+  border-radius: 35px 35px 0 0;
+  padding: 24px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.report-card {
+  width: 100%;
+  max-width: 460px;
+  padding: 28px;
+  background: white;
+  color: #10283d;
+  border-radius: 18px;
+}
+
+.report-card h2 {
+  margin: 0 0 8px;
+}
+
+.report-card p {
+  margin: 0 0 20px;
+  color: #526170;
+}
+
+.report-card label {
+  display: block;
+  margin: 14px 0 6px;
+  font-weight: bold;
+}
+
+.report-card label span {
+  font-weight: normal;
+}
+
+.report-card input,
+.report-card textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #b8c2cc;
+  border-radius: 8px;
+  font: inherit;
+}
+
+.report-card textarea {
+  resize: vertical;
+}
+
+.report-card button {
+  margin-top: 18px;
+  padding: 12px 18px;
+  background: #e5a900;
+  color: #10283d;
+  border: 0;
+  border-radius: 8px;
+  font: inherit;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.report-thank-you {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 1000;
+  min-width: 280px;
+  max-width: 360px;
+  padding: 18px 48px 18px 20px;
+  color: #10283d;
+  background: #fff7dc;
+  border: 2px solid #e5a900;
+  border-radius: 14px;
+  box-shadow: 0 10px 28px rgba(16, 40, 61, 0.25);
+}
+
+.report-thank-you strong {
+  color: #3565a3;
+  font-size: 18px;
+}
+
+.report-thank-you button {
+  position: absolute;
+  top: 8px;
+  right: 10px;
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: #10283d;
+  font-size: 22px;
+  line-height: 28px;
+  cursor: pointer;
+}
+
+.information {
+  flex: 1;
+  min-width: 0;
+  padding: 35px;
+}
+
+.information h2 {
+  color: #e5a900;
+  font-size: 36px;
+}
+
+.information h4 {
+  color: #e5c982;
+  font-size: 17px;
+  line-height: 1.4;
+}
+
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #f4f6f8;
+}
+
+header {
+  background: #3565a3;
+  padding: 15px 30px;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+}
+
+.logo {
+  color: white;
+  font-size: 22px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 18px;
+  list-style: none;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+}
+
+.ticker {
+  background: #e5a900;
+  padding: 8px;
+  overflow: hidden;
+}
+
+.ticker-text {
+  white-space: nowrap;
+}
+
+.home {
+  background-image: url("bullying.jfif");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  color: white;
+  padding: 50px;
+}
+
+.home h1 {
+  color: #e5a900;
+  font-size: 40px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  font-weight: bold;
+}
+
+.home a,
+.help a {
+  background: #e5a900;
+  color: #10283d;
+  padding: 10px 15px;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.about {
+  background: white;
+  padding: 35px 50px;
+}
+
+.why {
+  padding: 35px 50px;
+}
+
+.about h2,
+.why h2,
+.help h2 {
+  color: #3565a3;
+}
+
+.info-boxes {
+  display: flex;
+  gap: 15px;
+}
+
+.info-box {
+  background: white;
+  border: 2px solid #e5a900;
+  padding: 15px;
+  width: 30%;
+}
+
+.help {
+  background: #3565a3;
+  color: white;
+  padding: 35px 50px;
+}
+
+.help h2 {
+  color: #e5a900;
+}
+
+.poster-gallery {
+  margin: 30px 30px 50px;
+  padding: 35px;
+  background: white;
+  border-radius: 24px;
+}
+
+.poster-gallery h2 {
+  margin: 0 0 24px;
+  color: #3565a3;
+  text-align: center;
+  font-size: 32px;
+}
+
+.poster-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.poster-card {
+  margin: 0;
+  min-height: 360px;
+  padding: 12px;
+  background: #f4f6f8;
+  border: 2px solid #e5a900;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  box-shadow: 0 8px 18px rgba(16, 40, 61, 0.12);
+}
+
+.poster-card img {
+  width: 100%;
+  height: 336px;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+.decorative-posters {
+  max-width: 900px;
+  margin: 20px auto 0;
+  padding: 0 30px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 12px;
+}
+
+.decorative-posters figure {
+  margin: 0;
+  height: 190px;
+  padding: 7px;
+  background: white;
+  border: 2px solid #e5a900;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 6px 14px rgba(16, 40, 61, 0.12);
+  transform: none;
+}
+
+.decorative-posters .rainbow-poster {
+  border-color: #3565a3;
+  transform: rotate(0);
+}
+
+.decorative-posters img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+@media (max-width: 900px) {
+  .poster-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .decorative-posters {
+    padding: 0 20px;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 520px) {
+  .poster-gallery {
+    margin: 20px 15px 35px;
+    padding: 20px 15px;
+  }
+
+  .poster-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .poster-card,
+  .poster-card img {
+    min-height: 280px;
+    height: 280px;
+  }
+
+  .decorative-posters {
+    margin-top: 20px;
+    padding: 0 15px;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .decorative-posters figure {
+    height: 150px;
+    padding: 5px;
+  }
+}

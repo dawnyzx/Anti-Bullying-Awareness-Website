@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Anti bullying report</title>
+    <link rel="stylesheet" href="project.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar">
+        <div class="logo">StopBullying</div>
+
+        <ul class="nav-links">
+          <li><a href="project2.html">Home</a></li>
+          <li><a href="project.html#about">About Bullying</a></li>
+          <li><a href="project.html#types">Types</a></li>
+          <li><a href="project.html#help">How to Help</a></li>
+          <li><a href="project1.html">Report</a></li>
+        </ul>
+      </nav>
+    </header>
+    <div class="ticker">
+      <div class="ticker-text">
+        💡 Bullying can happen in person or online • Speak up when you see
+        bullying • Everyone deserves to feel safe • Be kind, not cruel •
+        Cyberbullying can happen online •
+      </div>
+    </div>
+
+    <div
+      id="report-thank-you"
+      class="report-thank-you"
+      role="status"
+      aria-live="polite"
+      tabindex="-1"
+      hidden
+    >
+      <strong>Thank you for reporting.</strong>
+      <button type="button" aria-label="Close notification">×</button>
+    </div>
+
+    <section class="decorative-posters" aria-label="Anti-bullying posters">
+      <figure>
+        <img
+          src="748301294319184191.jfif"
+          alt="Anti-bullying awareness poster"
+        />
+      </figure>
+      <figure class="rainbow-poster">
+        <img
+          src="A Rainbow Flag Could Have Changed My Life….jfif"
+          alt="Rainbow flag anti-bullying poster"
+        />
+      </figure>
+      <figure>
+        <img
+          src="837810336940149350.jfif"
+          alt="Anti-bullying awareness poster"
+        />
+      </figure>
+    </section>
+
+    <div class="container">
+      <section class="report" aria-labelledby="report-title">
+        <div class="report-card">
+          <h2 id="report-title">Report bullying</h2>
+          <p>Share what happened so a trusted adult can help.</p>
+          <form id="report-form">
+            <label for="reporter-name">Your name <span>(optional)</span></label>
+            <input
+              id="reporter-name"
+              name="reporter-name"
+              type="text"
+              autocomplete="name"
+            />
+
+            <label for="incident-date">When did it happen?</label>
+            <input
+              id="incident-date"
+              name="incident-date"
+              type="date"
+              required
+            />
+
+            <label for="incident-location">Where did it happen?</label>
+            <input
+              id="incident-location"
+              name="incident-location"
+              type="text"
+              required
+            />
+
+            <label for="incident-details">What happened?</label>
+            <textarea
+              id="incident-details"
+              name="incident-details"
+              rows="4"
+              required
+            ></textarea>
+
+            <button type="submit">Submit report</button>
+          </form>
+        </div>
+      </section>
+      <div class="information">
+        <h2>STOP BULLYING</h2>
+        <h4>
+          Anti-bullying encompasses the policies, laws, and proactive actions
+          designed to identify, prevent, and stop repeated aggressive behavior
+          that exploits a power imbalance.
+        </h4>
+        <h4>
+          Bullying can take many forms, including physical, verbal, social, and
+          cyberbullying. It can occur in schools, workplaces, online platforms,
+          and other social settings. The impact of bullying can be severe,
+          leading to emotional distress, mental health issues, and even
+          long-term consequences for both the victim and the perpetrator.
+        </h4>
+      </div>
+    </div>
+
+    <section class="poster-gallery" aria-labelledby="poster-gallery-title">
+      <h2 id="poster-gallery-title">Stop Bullying Awareness Posters</h2>
+      <div class="poster-grid">
+        <figure class="poster-card">
+          <img
+            src="stop bullying.jfif"
+            alt="Stop bullying awareness poster"
+            loading="lazy"
+          />
+        </figure>
+        <figure class="poster-card">
+          <img
+            src="stop bullying2.jfif"
+            alt="Second stop bullying awareness poster"
+            loading="lazy"
+          />
+        </figure>
+        <figure class="poster-card">
+          <img
+            src="Poster Referensi.jfif"
+            alt="Anti-bullying poster reference"
+            loading="lazy"
+          />
+        </figure>
+        <figure class="poster-card">
+          <img
+            src="Stop Bullying Poster.jfif"
+            alt="Stop Bullying poster"
+            loading="lazy"
+          />
+        </figure>
+      </div>
+    </section>
+
+    <script>
+      const reportForm = document.getElementById("report-form");
+      const thankYouMessage = document.getElementById("report-thank-you");
+
+      reportForm.addEventListener("submit", function (event) {
+        event.preventDefault();
+        thankYouMessage.hidden = false;
+        thankYouMessage.focus();
+
+        window.setTimeout(function () {
+          if (!thankYouMessage.matches(":focus-within")) {
+            thankYouMessage.hidden = true;
+          }
+        }, 5000);
+      });
+
+      thankYouMessage.querySelector("button").addEventListener("click", function () {
+        thankYouMessage.hidden = true;
+      });
+    </script>
+  </body>
+</html>
